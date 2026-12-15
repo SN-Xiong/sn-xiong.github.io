@@ -26,10 +26,9 @@ I have also explored AI for mathematics, including reinforcement learning for ti
 - **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
 {% endcomment %}
 
+{% include_relative _includes/publications.md %}
 
 {% include_relative _includes/preprints.md %}
-
-{% include_relative _includes/publications.md %}
 
 {% comment %}
 {% include_relative _includes/service.md %}
