@@ -1,5 +1,12 @@
 main:
 
+  - title: "Resolving Quasiperiodic Order in Crystalline Interfaces"
+    authors: "<strong>Suining Xiong</strong>, Wenwen Zou, Pingwen Zhang, and Kai Jiang"
+    conference_short: arXiv
+    conference: "arXiv:2603.21158, 2026"
+    pdf: https://arxiv.org/pdf/2603.21158
+    others: '<a href="https://arxiv.org/abs/2603.21158" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Abstract</a>'
+    
   - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
     authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
     conference_short: MICCAI
