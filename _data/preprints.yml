@@ -11,7 +11,7 @@ main:
     authors: "Kai Jiang, and <strong>Suining Xiong</strong>"
     conference_short: arXiv
     conference: "	arXiv:2611.23892, 2026"
-    pdf: https://arxiv.org/abs/2611.23892
+    pdf: https://arxiv.org/pdf/2611.23892
     others: '<a href="https://arxiv.org/abs/2611.23892" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Abstract</a>'
     
 #  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
