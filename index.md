@@ -8,8 +8,6 @@ I am a Ph.D. student at ...
 
 ## Research Interests
 
-## Research Interests
-
 My research centers on **quasiperiodic systems**, with a particular emphasis on numerical methods and optimization theory.
 
 - **Computational Mathematics** — Scientific computing, numerical optimization
