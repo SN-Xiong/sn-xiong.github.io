@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student in the School of Mathematical Sciences at Peking University, jointly advised by Prof. Pingwen Zhang ([URL](https://math.pku.edu.cn/pzhang/zh/)) and Prof. Kai Jiang.
+I am a Ph.D. student in the School of Mathematical Sciences at Peking University, jointly advised by Prof. [Pingwen Zhang](https://math.pku.edu.cn/pzhang/zh/) and Prof. Kai Jiang.
 
 ## Research Interests
 
