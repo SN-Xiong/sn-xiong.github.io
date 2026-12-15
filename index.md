@@ -8,7 +8,7 @@ I am a Ph.D. student in the School of Mathematical Sciences at Peking University
 
 ## Research Interests
 
-My research centers on **quasiperiodic systems**, with a particular emphasis on numerical methods and optimization theory.
+My research focuses on the mathematical and computational aspects of quasiperiodic systems, with particular interests in numerical methods, optimization, and the structure of quasicrystals.
 
 - **Computational Mathematics** — Scientific computing, numerical optimization
 - **Tiling Theory** — Combinatorial and harmonic-analytic aspects of tilings
